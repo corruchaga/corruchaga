@@ -1,16 +1,31 @@
-## Hi there 👋
+# Sergi Corruchaga
 
-<!--
-**corruchaga/corruchaga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior developer from Spain (DAM graduate, currently studying DAW). I like tools where the AI does the thinking and deterministic code makes the decisions.
 
-Here are some ideas to get you started:
+## Featured project: D-Engine
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**The AI thinks, the gate decides.** A deterministic harness for LLM code edits: the model proposes `SEARCH/REPLACE` patches, a local runtime applies them in a shadow git worktree, and the TypeScript compiler gates the merge. Benchmarked against OpenCode, Aider and DeepSeek's official agent (dsh): 10 tasks, 5 contenders, 2 deliberate traps, full methodology disclosed.
+
+| Metric | D-Engine | Agentic loop (dsh, factory) |
+| --- | --- | --- |
+| Quality (max 50) | 48 | 48 |
+| Tokens per task | ~2,100 (bounded) | ~93,000 (range 32K–214K) |
+| Time per task | ~2.7 s | ~38 s |
+| Broken commits on main | 0 | — |
+
+Same quality, **14–42× fewer tokens**, predictable bill, zero broken merges. The full benchmark — frozen prompts, voided rows and all — ships in the repo.
+
+- Repo: https://github.com/corruchaga/D-Engine
+- Article (EN): *(dev.to — coming soon)*
+- Artículo (ES): *(dev.to / LinkedIn — próximamente)*
+
+## Currently
+
+- Studying DAW (web application development), after DAM
+- Building D-Engine v0.3: new-file creation, compiler-feedback retries, Verify-if-fuzzy
+- Open to junior opportunities where engineering rigor is valued
+
+## Elsewhere
+
+- dev.to: *(coming soon)*
+- LinkedIn: https://www.linkedin.com/in/sergio-corruchaga-965431378/
