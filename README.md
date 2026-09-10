@@ -16,8 +16,8 @@ Junior developer from Spain (DAM graduate, currently studying DAW). I like tools
 Same quality, **14–42× fewer tokens**, predictable bill, zero broken merges. The full benchmark — frozen prompts, voided rows and all — ships in the repo.
 
 - Repo: https://github.com/corruchaga/D-Engine
-- Article (EN): *(dev.to — coming soon)*
-- Artículo (ES): *(dev.to / LinkedIn — próximamente)*
+- Article (EN): [The AI thinks, the gate decides — dev.to](https://dev.to/sergiocorruchaga/the-ai-thinks-the-gate-decides-how-i-made-llm-code-edits-deterministic-and-cut-token-usage-42x-5cbi)
+- Artículo (ES): *(LinkedIn — próximamente)*
 
 ## Currently
 
@@ -27,5 +27,5 @@ Same quality, **14–42× fewer tokens**, predictable bill, zero broken merges. 
 
 ## Elsewhere
 
-- dev.to: *(coming soon)*
-- LinkedIn: https://www.linkedin.com/in/sergio-corruchaga-965431378/
+- dev.to: https://dev.to/sergiocorruchaga
+- LinkedIn: https://www.linkedin.com/in/sergiocorruchaga/
