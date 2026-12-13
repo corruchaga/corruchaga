@@ -1,6 +1,6 @@
 # Sergi Corruchaga
 
-Junior developer from Spain (DAM graduate, currently studying DAW). I like tools where the AI does the thinking and deterministic code makes the decisions.
+Junior developer from Spain, DAM graduate. I like tools where the AI does the thinking and deterministic code makes the decisions.
 
 ## Featured project: D-Engine
 
