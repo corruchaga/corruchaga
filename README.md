@@ -21,7 +21,6 @@ Same quality, **14–42× fewer tokens**, predictable bill, zero broken merges. 
 
 ## Currently
 
-- Studying DAW (web application development), after DAM
 - Building D-Engine v0.3: new-file creation, compiler-feedback retries, Verify-if-fuzzy
 - Open to junior opportunities where engineering rigor is valued
 
